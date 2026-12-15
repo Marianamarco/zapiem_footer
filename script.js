@@ -46,7 +46,7 @@ const translations = {
     },
     services: {
       title: 'Servicios',
-      subtitle: 'Consultoría y tecnología de alto valor agregado, basadas en más de 20 años de experiencia en proyectos de consultoría y soluciones IT en distintos países y escenarios.',
+      subtitle: 'Consultoría y tecnología de alto valor agregado, basadas en más de 30 años de experiencia en proyectos de consultoría y soluciones IT en distintos países y escenarios.',
       card1: {
         title: 'Dirección Estratégica',
         item1: 'Modelos integrados de gestión',
@@ -118,7 +118,7 @@ const translations = {
     },
     services: {
       title: 'Services',
-      subtitle: 'High-value consulting and technology, built on more than 20 years of experience in consulting projects and IT solutions across different countries and scenarios.',
+      subtitle: 'High-value consulting and technology, built on more than 30 years of experience in consulting projects and IT solutions across different countries and scenarios.',
       card1: {
         title: 'Strategic Direction',
         item1: 'Integrated management models',

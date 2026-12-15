@@ -254,14 +254,17 @@
   }
   .service-card ul{ list-style:none; }
   .service-card li{
+    position:relative;
     font-size:0.92rem;
     color:rgba(11,20,32,0.72);
-    padding:0.5rem 0;
+    /* sangría colgante: la segunda línea arranca debajo del texto, no del guion */
+    padding:0.5rem 0 0.5rem 1.6em;
     border-top:1px solid var(--paper-line);
   }
   .service-card li:first-child{ border-top:none; }
   .service-card li::before{
-    content:'—'; color:var(--brass-dim); margin-right:0.5rem;
+    content:'—'; color:var(--brass-dim);
+    position:absolute; left:0; top:0.5rem;
   }
 
   /* ===== TRACK RECORD STRIP ===== */
@@ -324,6 +327,9 @@
   .footer-right{ justify-self:end; text-align:right; }
   /* Logo completo, con bajada, a un tamaño donde sí se lee */
   .footer-logo{ height:clamp(64px, 7vw, 92px); width:auto; max-width:100%; }
+  .footer-logo-link{ display:block; line-height:0; transition:opacity .25s ease, transform .25s ease; }
+  .footer-logo-link:hover{ opacity:.85; transform:translateY(-2px); }
+  .footer-logo-link:focus-visible{ outline:1px solid var(--brass); outline-offset:6px; }
 
   /* Reveal on scroll */
   .reveal{ opacity:0; transform:translateY(18px); transition:opacity 0.8s ease, transform 0.8s ease; }
@@ -341,6 +347,6 @@
     .services-grid{ grid-template-columns:1fr; }
     .strip{ gap:2rem 3rem; }
     footer{ grid-template-columns:1fr; justify-items:center; text-align:center; gap:1.2rem; }
-    .footer-logo{ order:-1; }
+    .footer-logo-link{ order:-1; }
     .footer-left,.footer-right{ justify-self:center; text-align:center; }
   }
